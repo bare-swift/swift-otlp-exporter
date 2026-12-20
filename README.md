@@ -9,7 +9,7 @@ Part of the [bare-swift](https://github.com/bare-swift) ecosystem.
 ## Install
 
 ```swift
-.package(url: "https://github.com/bare-swift/swift-otlp-exporter.git", from: "0.2.0")
+.package(url: "https://github.com/bare-swift/swift-otlp-exporter.git", from: "1.0.0")
 ```
 
 ```swift
@@ -65,9 +65,9 @@ let payload: Bytes = OTLP.encode(request)
 
 ## Scope
 
-**v0.1 covers:** OTLP metrics over HTTP+protobuf only. All five OTLP metric types (Gauge, Sum, Histogram, ExponentialHistogram, Summary), Resource and InstrumentationScope attributes, Exemplars, AggregationTemporality.
+**Covers:** OTLP metrics over HTTP+protobuf only. All five OTLP metric types (Gauge, Sum, Histogram, ExponentialHistogram, Summary), Resource and InstrumentationScope attributes, Exemplars, AggregationTemporality.
 
-**Out of scope (deferred):** traces, logs, gRPC transport, JSON OTLP, the HTTP transport itself, decoder. Adapters from `swift-prometheus` / `swift-hdrhistogram` / `swift-ddsketch` will ship as separate packages.
+**Out of scope:** gRPC transport, the HTTP transport itself, and a decoder. Traces, logs and JSON OTLP ship as separate packages built on this one: [swift-tracing-otlp](https://github.com/bare-swift/swift-tracing-otlp), [swift-log-otlp](https://github.com/bare-swift/swift-log-otlp) and [swift-otlp-json](https://github.com/bare-swift/swift-otlp-json).
 
 ## Documentation
 
