@@ -9,7 +9,7 @@ Part of the [bare-swift](https://github.com/bare-swift) ecosystem.
 ## Install
 
 ```swift
-.package(url: "https://github.com/bare-swift/swift-otlp-exporter.git", from: "0.1.0")
+.package(url: "https://github.com/bare-swift/swift-otlp-exporter.git", from: "0.2.0")
 ```
 
 ```swift
